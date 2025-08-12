@@ -1,0 +1,12 @@
+[
+  {
+    "question": "O‘zbekiston poytaxti qaysi?",
+    "options": ["Samarqand", "Toshkent", "Buxoro", "Andijon"],
+    "answer": 1
+  },
+  {
+    "question": "HTML nima uchun ishlatiladi?",
+    "options": ["Ma'lumotlarni saqlash", "Veb sahifa tuzish", "Ma'lumotlar bazasi", "O'yin yaratish"],
+    "answer": 1
+  }
+]
